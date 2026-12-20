@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冬に、みんなに聞いたこと</title>
+<link rel="icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="あかり｜時間がない人の美容">
+<meta property="og:title" content="冬に、みんなに聞いたこと">
+<meta property="og:description" content="Threadsで聞いた冬の困りごとと、わたしが選ぶ時に見る所。">
+<meta property="og:url" content="https://akari-3min-care.github.io/care/fuyu.html">
+<meta property="og:image" content="https://akari-3min-care.github.io/care/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="icon.png">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#FAF7F2; --surface:#FFFFFF; --ink:#3F3431; --muted:#8A7B75;
+  --accent:#EFC7CB; --accent-deep:#C98B92; --line:#EAE2DA;
+  --font-display:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;
+  --font-body:"Noto Sans JP","Hiragino Sans",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#211C1A; --surface:#2B2422; --ink:#F0E8E3; --muted:#AD9C94;
+  --accent:#6E4F52; --accent-deep:#E8B2B9; --line:#3B322F; color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#211C1A;--surface:#2B2422;--ink:#F0E8E3;--muted:#AD9C94;--accent:#6E4F52;--accent-deep:#E8B2B9;--line:#3B322F;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.9;margin:0;-webkit-font-smoothing:antialiased}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance}
+
+.hero{padding:48px 0 28px}
+.hero .who{font-size:.78rem;letter-spacing:.14em;color:var(--muted);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.hero .who::after{content:"";flex:1;height:1px;background:var(--line)}
+h1{font-size:1.65rem;line-height:1.5}
+.lead{color:var(--muted);font-size:.93rem;margin-top:14px}
+.prtop{display:inline-block;font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin:0 0 14px}
+
+.note{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:.8rem;line-height:1.85;color:var(--muted);margin:22px 0 0}
+.note p{margin:0 0 8px}
+.note p:last-child{margin:0}
+
+h2{font-size:1.12rem;margin:44px 0 14px;padding-left:12px;border-left:3px solid var(--accent-deep)}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 20px}
+.how dl{margin:0}
+.how dt{font-family:var(--font-display);font-size:.98rem;margin:18px 0 4px}
+.how dd{margin:0 0 18px;color:var(--muted);font-size:.9rem}
+
+.band{display:inline-block;font-size:.76rem;letter-spacing:.08em;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;margin:34px 0 4px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;display:flex;gap:16px}
+.band .n{margin-left:10px;color:var(--accent-deep);font-size:.72rem;font-weight:700}
+.card img{width:84px;height:84px;object-fit:contain;border-radius:10px;background:#fff;flex:0 0 84px}
+.card .body{flex:1;min-width:0}
+.brand{font-size:.76rem;letter-spacing:.06em;color:var(--muted)}
+.name{font-family:var(--font-display);font-size:1.02rem;line-height:1.45;margin:3px 0 8px}
+.spec{font-size:.84rem;color:var(--muted);margin:0 0 12px}
+.spec b{color:var(--ink);font-weight:700;font-size:.95rem}
+.rev{font-size:.8rem;color:var(--muted);margin:0 0 12px;display:flex;align-items:center;gap:6px}
+.rev .star{color:var(--accent-deep);font-weight:700}
+.used{display:inline-block;font-size:.7rem;letter-spacing:.06em;background:var(--accent);color:#3F3431;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle;font-family:var(--font-body);font-weight:700}
+.catlab{margin-left:8px;padding-left:8px;border-left:1px solid var(--line)}
+.noimg{width:84px;height:84px;flex:0 0 84px;border-radius:10px;border:1px dashed var(--line);display:grid;place-items:center;font-size:.72rem;color:var(--muted)}
+.bandnote{font-size:.85rem;color:var(--muted);margin:8px 0 0}
+.go{display:inline-block;font-size:.86rem;text-decoration:none;color:var(--ink);border:1px solid var(--accent-deep);border-radius:999px;padding:7px 18px}
+.go:hover{background:var(--accent)}
+.why{font-size:.85rem;color:var(--muted);margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+
+footer{margin:56px 0 40px;font-size:.78rem;color:var(--muted);line-height:1.85}
+footer a{color:var(--muted)}
+.asked{font-size:.8rem;color:var(--muted);margin:0 0 6px}
+.look{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;font-size:.9rem;margin-top:10px}
+.look p{margin:0}
+.toplink{display:block;background:var(--surface);border:1px solid var(--accent-deep);border-radius:14px;padding:12px 16px;margin:16px 0 0;text-decoration:none;color:var(--ink);font-size:.92rem}
+</style>
+
+<div class="wrap">
+
+<div class="hero">
+  <div class="who">あかり｜時間がない人の美容</div>
+  <p class="prtop">【PR】このページには楽天アフィリエイトの広告（リンク）が含まれます</p>
+  <h1>冬に、みんなに聞いたこと</h1>
+  <p class="lead">Threadsで「何を使ってる？」と聞いた冬の困りごとを、ここにまとめています。<br>答えが少ない回もあるので、<b>わたしが選ぶ時に見る所</b>も書いておきます。</p>
+</div>
+
+<h2>かかと</h2>
+<p class="asked">12月4日に聞いたこと：靴下にかかとが引っかかった日</p>
+<div class="look"><p>朝の3分に足したくないので、寝る前に使える物から見ています。</p></div>
+<div class="card">
+  <div class="noimg">画像なし</div>
+  <div class="body">
+    <div class="brand">温むすび</div>
+    <div class="name">足うら美人おやすみサポーター</div>
+    <a class="go" href="https://a.r10.to/hY6pd2" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+  </div>
+</div>
+<h2>髪の広がり</h2>
+<p class="asked">12月5日に聞いたこと：朝、髪が広がってまとまらない日</p>
+<div class="look"><p>朝は手でなじませて終われるか、を見ています。</p></div>
+<div class="card">
+  <div class="noimg">画像なし</div>
+  <div class="body">
+    <div class="brand">オルビス</div>
+    <div class="name">エッセンスインヘアミルク ボトル入り</div>
+    <a class="go" href="https://a.r10.to/h5MNj6" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+  </div>
+</div>
+<h2>ハンドクリーム</h2>
+<p class="asked">12月13日に聞いたこと：塗ったあとベタつかない物</p>
+<div class="look"><p>家事の合間に塗るので、すぐ手を使えるかを見ています。</p></div>
+<div class="card">
+  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/allna/top/905b072wnfzkl.jpg?_ex=300x300" alt="ハンドクリーム">
+  <div class="body">
+    <div class="brand">オルナ オーガニック</div>
+    <div class="name">ハンドクリーム</div>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00t45po.9mern46a.g00t45po.9mero9eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2F905b072wnfzkl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000265%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="why">43gで、天然アロマの香りがついています</p>
+  </div>
+</div>
+<h2>冬の化粧水</h2>
+<p class="asked">12月14日に聞いたこと：冬だけ使っている化粧水</p>
+<div class="look"><p>座ったまま片手で出せるか、つめかえがあるか、を見ています。</p></div>
+<div class="card">
+  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt="プリマモイスト ローション">
+  <div class="body">
+    <div class="brand">アテニア</div>
+    <div class="name">プリマモイスト ローション</div>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157617%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000239%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="why">2〜3プッシュで1回分。つめかえ用もあります</p>
+  </div>
+</div>
+<h2>リップ</h2>
+<p class="asked">12月20日に聞いたこと：色つきのリップを使っているか</p>
+<div class="look"><p>寝る前に塗る物と、朝ポケットに入れておく物を分けるか、を考えています。</p></div>
+<div class="card">
+  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt="リップクリーム">
+  <div class="body">
+    <div class="brand">ファンケル</div>
+    <div class="name">リップクリーム</div>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3090-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000233%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+  </div>
+</div>
+<div class="card">
+  <div class="noimg">画像なし</div>
+  <div class="body">
+    <div class="brand">ナイアード</div>
+    <div class="name">ビーワックスリップクリーム 10ml</div>
+    <a class="go" href="https://a.r10.to/hPRZVV" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+  </div>
+</div>
+
+<div class="note">
+    <p>※ このページには<b>楽天アフィリエイトのリンク</b>が含まれます。ここから購入されると、売上の一部が運営者に入ることがあります。</p>
+    <p>※ 効き目や効果については書いていません。肌に合うかどうかは人によって違います。合わないときは使用をやめてください。</p>
+    <p>※ 値段や在庫は変わるので、楽天市場のページで確かめてください。</p>
+  </div>
+
+<footer>
+  <p>どれを載せるかは、わたしの基準（各テーマの「見ている所」）で決めました。順位ではありません。</p>
+  <p>2026年12月20日 時点 ／ <a href="./">楽天で見ているスキンケア</a> ／ <a href="care.html">3分で終わるスキンケア（やり方のほう）</a> ／ <a href="100kin.html">ここは100均でいい</a></p>
+</footer>
+
+</div>
