@@ -2,286 +2,269 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>楽天で見ているスキンケア</title>
+<title>寝かしつけのあと、自分のケアが最後になるママへ｜あかり</title>
 <link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="楽天で見ているスキンケア">
-<meta property="og:title" content="楽天で見ているスキンケア">
-<meta property="og:description" content="3分で終わらせたい人の目で選びました。楽天で見ているスキンケア15件。">
+<meta property="og:site_name" content="あかり｜時間がない人の美容">
+<meta property="og:title" content="寝かしつけのあと、自分のケアが最後になるママへ">
+<meta property="og:description" content="子どもの保湿が終わるころ、自分の顔はもう乾いてる。そんな夜でも続けられる形だけ置いています。">
 <meta property="og:url" content="https://akari-3min-care.github.io/care/">
 <meta property="og:image" content="https://akari-3min-care.github.io/care/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="apple-touch-icon" href="icon.png">
-
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
 :root{
   --bg:#FAF7F2; --surface:#FFFFFF; --ink:#3F3431; --muted:#8A7B75;
-  --accent:#EFC7CB; --accent-deep:#C98B92; --line:#EAE2DA;
+  --accent:#EFC7CB; --accent-deep:#C98B92; --line:#EAE2DA; --night:#5B6B8C; --night-soft:#E4E8F1; --skin:#F3D9C4;
   --font-display:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;
   --font-body:"Noto Sans JP","Hiragino Sans",sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+@media (prefers-color-scheme:dark){:root{
   --bg:#211C1A; --surface:#2B2422; --ink:#F0E8E3; --muted:#AD9C94;
-  --accent:#6E4F52; --accent-deep:#E8B2B9; --line:#3B322F; color-scheme:dark;}}
-:root[data-theme="dark"]{--bg:#211C1A;--surface:#2B2422;--ink:#F0E8E3;--muted:#AD9C94;--accent:#6E4F52;--accent-deep:#E8B2B9;--line:#3B322F;color-scheme:dark}
+  --accent:#6E4F52; --accent-deep:#E8B2B9; --line:#3B322F; --night:#A9B8D6; --night-soft:#2E3341; color-scheme:dark;}}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.9;margin:0;-webkit-font-smoothing:antialiased}
-.wrap{max-width:620px;margin:0 auto;padding:0 16px}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.85;margin:0;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
 h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance}
+a{color:inherit}
+.who{font-size:.78rem;letter-spacing:.14em;color:var(--muted);display:flex;align-items:center;gap:10px;margin:28px 0 12px}
+.who::after{content:"";flex:1;height:1px;background:var(--line)}
+.prtop{display:inline-block;font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin:0 0 18px}
+svg text{font-family:var(--font-display)}
 
-.hero{padding:48px 0 28px}
-.hero .who{font-size:.78rem;letter-spacing:.14em;color:var(--muted);display:flex;align-items:center;gap:10px;margin-bottom:16px}
-.hero .who::after{content:"";flex:1;height:1px;background:var(--line)}
-h1{font-size:1.65rem;line-height:1.5}
-.lead{color:var(--muted);font-size:.93rem;margin-top:14px}
-.toplink{display:block;background:var(--surface);border:1px solid var(--accent-deep);border-radius:14px;padding:12px 16px;margin:16px 0 0;text-decoration:none;color:var(--ink);font-size:.92rem}
-.prtop{display:inline-block;font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin:0 0 14px}
+/* ① 最初の一言 */
+.hero{background:var(--night-soft);border-radius:24px;padding:26px 20px 18px;overflow:hidden}
+.hero h1{font-size:1.55rem;line-height:1.5}
+.hero p{margin:12px 0 0;font-size:.93rem;color:var(--muted)}
+.hero svg{display:block;width:100%;height:auto;margin-top:14px}
+.hero .st{opacity:0;animation:pop .6s ease forwards}
+.hero .st1{animation-delay:.3s}.hero .st2{animation-delay:1.1s}.hero .st3{animation-delay:1.9s}.hero .st4{animation-delay:2.9s}
+.hero .dash{stroke-dasharray:480;stroke-dashoffset:480;animation:draw 3s ease forwards .2s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
 
-.note{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:.8rem;line-height:1.85;color:var(--muted);margin:22px 0 0}
-.note p{margin:0 0 8px}
-.note p:last-child{margin:0}
+h2{font-size:1.18rem;margin:46px 0 6px}
+.sub{font-size:.86rem;color:var(--muted);margin:0 0 14px}
 
-h2{font-size:1.12rem;margin:44px 0 14px;padding-left:12px;border-left:3px solid var(--accent-deep)}
-.how{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 20px}
-.how dl{margin:0}
-.how dt{font-family:var(--font-display);font-size:.98rem;margin:18px 0 4px}
-.how dd{margin:0 0 18px;color:var(--muted);font-size:.9rem}
+/* ② 悩みのタイル */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 12px;text-decoration:none;font-size:.9rem;line-height:1.5}
+.tile:hover{border-color:var(--accent-deep)}
+.tile img,.tile svg{width:64px;height:64px;object-fit:contain}
+.tile b{font-family:var(--font-display);font-size:.95rem}
 
-.band{display:inline-block;font-size:.76rem;letter-spacing:.08em;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;margin:34px 0 4px}
+/* ③ 動く図解（スライド） */
+.player{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.stage{position:relative;aspect-ratio:4/5;max-height:560px;width:100%;background:linear-gradient(180deg,var(--night-soft),var(--bg))}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 18px 22px;opacity:0;transition:opacity .5s ease;pointer-events:none}
+.slide.on{opacity:1}
+.slide svg{width:min(100%,360px);height:auto}
+.slide .cap{font-family:var(--font-display);font-size:1.15rem;text-align:center;line-height:1.5;margin-top:10px}
+.slide .cap small{display:block;font-family:var(--font-body);font-size:.78rem;color:var(--muted);margin-top:4px}
+.slide .step{position:absolute;top:14px;left:16px;font-size:.75rem;font-weight:700;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:999px;padding:1px 10px;background:var(--surface)}
+.clock{position:absolute;top:12px;right:14px;font-family:var(--font-display);font-size:.95rem;background:var(--surface);border-radius:999px;padding:2px 12px;border:1px solid var(--line)}
+.bars{display:flex;gap:4px;padding:10px 14px 0}
+.bars span{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.bars span i{display:block;height:100%;width:0;background:var(--accent-deep)}
+.ctrl{display:flex;justify-content:space-between;align-items:center;padding:8px 14px 12px;font-size:.82rem;color:var(--muted)}
+.ctrl button{font:inherit;font-size:.82rem;color:var(--ink);background:none;border:1px solid var(--accent-deep);border-radius:999px;padding:4px 14px;cursor:pointer}
+/* スライド内の小さな動き */
+.slide.on .bob{animation:bob 1.6s ease-in-out infinite}
+.slide.on .drip{animation:drip 1.2s ease-in infinite}
+.slide.on .hand{animation:press 1.4s ease-in-out infinite}
+.slide.on .tw{animation:tw 1.8s ease-in-out infinite}
+.slide.on .seq{opacity:0;animation:pop .5s ease forwards}
+.slide.on .q1{animation-delay:.2s}.slide.on .q2{animation-delay:.6s}.slide.on .q3{animation-delay:1s}.slide.on .q4{animation-delay:1.4s}.slide.on .q5{animation-delay:1.8s}.slide.on .q6{animation-delay:2.2s}.slide.on .q7{animation-delay:2.6s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes drip{0%{transform:translateY(0);opacity:1}100%{transform:translateY(26px);opacity:0}}
+@keyframes press{50%{transform:translate(4px,4px)}}
+@keyframes tw{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero .st,.slide .seq{opacity:1}.hero .dash{stroke-dashoffset:0}}
 
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;display:flex;gap:16px}
-.band .n{margin-left:10px;color:var(--accent-deep);font-size:.72rem;font-weight:700}
-.card img{width:84px;height:84px;object-fit:contain;border-radius:10px;background:#fff;flex:0 0 84px}
-.card .body{flex:1;min-width:0}
-.brand{font-size:.76rem;letter-spacing:.06em;color:var(--muted)}
-.name{font-family:var(--font-display);font-size:1.02rem;line-height:1.45;margin:3px 0 8px}
-.spec{font-size:.84rem;color:var(--muted);margin:0 0 12px}
-.spec b{color:var(--ink);font-weight:700;font-size:.95rem}
-.rev{font-size:.8rem;color:var(--muted);margin:0 0 12px;display:flex;align-items:center;gap:6px}
-.rev .star{color:var(--accent-deep);font-weight:700}
-.used{display:inline-block;font-size:.7rem;letter-spacing:.06em;background:var(--accent);color:#3F3431;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle;font-family:var(--font-body);font-weight:700}
-.catlab{margin-left:8px;padding-left:8px;border-left:1px solid var(--line)}
-.noimg{width:84px;height:84px;flex:0 0 84px;border-radius:10px;border:1px dashed var(--line);display:grid;place-items:center;font-size:.72rem;color:var(--muted)}
-.bandnote{font-size:.85rem;color:var(--muted);margin:8px 0 0}
-.go{display:inline-block;font-size:.86rem;text-decoration:none;color:var(--ink);border:1px solid var(--accent-deep);border-radius:999px;padding:7px 18px}
+.src{font-size:.74rem;color:var(--muted);margin:8px 2px 0}
+
+/* ④ 悩み別 */
+.worry{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px 18px;margin-top:16px;scroll-margin-top:16px}
+.worry-head{display:flex;gap:14px;align-items:center}
+.worry-head img,.worry-head svg{width:72px;height:72px;flex:0 0 72px;object-fit:contain;border-radius:14px;background:var(--bg)}
+.worry-head h3{font-size:1.05rem;line-height:1.5}
+.talk{font-size:.92rem;margin:14px 0 0}
+.tip{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:.88rem;line-height:1.7}
+.tip .lab{flex:0 0 auto;font-size:.72rem;font-weight:700;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:999px;padding:1px 9px;margin-top:2px}
+.pick{display:flex;gap:14px;align-items:center;border-top:1px dashed var(--line);margin-top:14px;padding-top:14px}
+.pick img,.pick .noimg{width:72px;height:72px;flex:0 0 72px;object-fit:contain;border-radius:10px;background:#fff}
+.noimg{border:1px dashed var(--line);display:grid;place-items:center;font-size:.7rem;color:var(--muted)}
+.pick .brand{font-size:.74rem;color:var(--muted);letter-spacing:.05em}
+.pick .name{font-family:var(--font-display);font-size:.98rem;line-height:1.4;margin:2px 0 4px}
+.pick .why{font-size:.8rem;color:var(--muted);margin:0 0 8px;line-height:1.6}
+.go{display:inline-block;font-size:.82rem;text-decoration:none;color:var(--ink);border:1px solid var(--accent-deep);border-radius:999px;padding:5px 14px}
 .go:hover{background:var(--accent)}
-.why{font-size:.85rem;color:var(--muted);margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+.badge{display:inline-block;font-size:.68rem;background:var(--accent);color:#3F3431;border-radius:999px;padding:1px 9px;margin-bottom:4px;font-weight:700}
 
-footer{margin:56px 0 40px;font-size:.78rem;color:var(--muted);line-height:1.85}
-footer a{color:var(--muted)}
+/* ⑤ まず3つ */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.three a{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-decoration:none;font-size:.78rem;line-height:1.45}
+.three img,.three .noimg{width:64px;height:64px;object-fit:contain;border-radius:10px;background:#fff;margin-bottom:6px}
+.three .n{font-family:var(--font-display);font-size:1.2rem;color:var(--accent-deep);line-height:1}
+.three .what{font-weight:700;margin:4px 0 2px;font-size:.86rem}
+
+/* ⑥ 入口 */
+.doors{display:grid;gap:10px}
+.door{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;text-decoration:none;font-size:.92rem}
+.door img{width:44px;height:44px;object-fit:contain}
+.door span{flex:1}
+.door::after{content:"→";color:var(--accent-deep)}
+
+.note{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.78rem;line-height:1.85;color:var(--muted);margin:40px 0 0}
+.note p{margin:0 0 6px}.note p:last-child{margin:0}
+footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted)}
 </style>
 
 <div class="wrap">
 
+<div class="who">あかり｜時間がない人の美容</div>
+<p class="prtop">【PR】このページには楽天アフィリエイトの広告（リンク）が含まれます</p>
+
+<!-- ① 最初の一言と、お風呂上がりの順番（動く図） -->
 <div class="hero">
-  <div class="who">あかり｜時間がない人の美容</div>
-  <p class="prtop">【PR】このページには楽天アフィリエイトの広告（リンク）が含まれます</p>
-  <h1>楽天で見ているスキンケア</h1>
-  <p class="lead">3分で終わらせたい人の目で選びました。<br><b>種類ごと</b>に分けて、それぞれ楽天市場のレビュー件数が多い順に並べています。</p>
-  <a class="toplink" href="fuyu.html">冬に、みんなに聞いたこと（かかと・髪・手・化粧水・リップ） →</a>
-
+  <h1>寝かしつけのあと、<br>自分のケアが最後になるママへ</h1>
+  <p>子どもの保湿も着替えも終わったころ、わたしの顔はもう乾いてる。そんな夜でも続けられる形だけ、ここに置いています。</p>
+  <svg viewBox="0 0 600 160" role="img" aria-label="お風呂上がりの順番。子どもを拭く、子どもの保湿、着替えと寝かしつけ、最後にやっと自分">
+    <g text-anchor="middle" font-size="15">
+      <line class="dash" x1="60" y1="62" x2="540" y2="62" stroke="#C98B92" stroke-width="2.5" stroke-linecap="round"/>
+      <g class="st st1">
+        <circle cx="60" cy="62" r="34" fill="#FFF" stroke="#EAE2DA"/>
+        <rect x="40" y="66" width="40" height="16" rx="8" fill="#EFC7CB"/><circle cx="60" cy="52" r="10" fill="#F3D9C4"/>
+        <text x="60" y="124" fill="#3F3431">子どもを拭く</text>
+      </g>
+      <g class="st st2">
+        <circle cx="220" cy="62" r="34" fill="#FFF" stroke="#EAE2DA"/>
+        <rect x="207" y="44" width="26" height="36" rx="7" fill="#E4E8F1" stroke="#5B6B8C" stroke-width="2"/><rect x="213" y="36" width="14" height="9" rx="2" fill="#5B6B8C"/>
+        <text x="220" y="124" fill="#3F3431">子どもの保湿</text>
+      </g>
+      <g class="st st3">
+        <circle cx="380" cy="62" r="34" fill="#FFF" stroke="#EAE2DA"/>
+        <path d="M398 48a14 14 0 1 0 6 22a11 11 0 1 1 -6 -22z" fill="#5B6B8C"/><circle cx="364" cy="50" r="2" fill="#5B6B8C"/>
+        <text x="380" y="124" fill="#3F3431">着替え・寝かしつけ</text>
+      </g>
+      <g class="st st4">
+        <circle cx="540" cy="62" r="38" fill="#C98B92"/>
+        <circle cx="540" cy="60" r="17" fill="#F3D9C4"/><path d="M522 58q18 -26 36 0q-4 -14 -18 -14t-18 14z" fill="#7A5A4F"/>
+        <text x="540" y="124" fill="#3F3431" font-weight="700">やっと自分</text>
+        <text x="540" y="146" fill="#8A7B75" font-size="12">（顔はもう乾いてる）</text>
+      </g>
+    </g>
+  </svg>
 </div>
 
-<h2>どう選んだか</h2>
-<div class="how">
-  <dl>
-    <dt>続けられる値段か</dt>
-    <dd>1本で終わるものより、来年も同じものを買えるかで見ています。</dd>
-    <dt>朝でも間に合うか</dt>
-    <dd>手に出してすぐなじむか。コットンが要るものは、朝のわたしには向きませんでした。</dd>
-    <dt>詰め替えがあるか</dt>
-    <dd>詰め替えがあると、続けるときに値段が下がります。ボトルを捨てる手間も減ります。</dd>
-  </dl>
+<!-- ② 悩みから入る -->
+<h2>いちばん近いのは、どれ？</h2>
+<p class="sub">押すと、その話のところまで下がります</p>
+<div class="tiles">
+  <a class="tile" href="#bath"><img src="it_order.png" alt=""><b>お風呂上がり、<br>自分の番が最後</b></a>
+  <a class="tile" href="#night"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#E4E8F1"/><path d="M40 14a18 18 0 1 0 10 30a14 14 0 1 1 -10 -30z" fill="#5B6B8C"/><circle cx="18" cy="18" r="2" fill="#5B6B8C"/><circle cx="48" cy="48" r="1.6" fill="#5B6B8C"/></svg><b>寝かしつけで、<br>そのまま寝落ち</b></a>
+  <a class="tile" href="#morning"><img src="it_cheek.png" alt=""><b>朝、鏡の前は<br>3分だけ</b></a>
+  <a class="tile" href="#hands"><img src="it_knuckle.png" alt=""><b>手と唇が、<br>冬はカサカサ</b></a>
 </div>
 
-<div class="band">クレンジング<span class="n">1</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3500-3999_2/3721-31_2603.jpg?_ex=300x300" alt="マイルドクレンジング オイル（つめかえ用）">
-  <div class="body">
-    <div class="brand">ファンケル</div>
-    <div class="name">マイルドクレンジング オイル（つめかえ用）</div>
-    <p class="spec"><b>1,870円</b></p>
-    <p class="rev"><span class="star">★ 4.85</span><span>楽天のレビュー 13,658件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3721-32%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009421%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">このページでレビューがいちばん多い商品です。115mLでおよそ57回分、2プッシュが目安です</p>
+<!-- ③ 動画：3分のやり方 -->
+<h2>見るだけ、3分のやり方</h2>
+<p class="sub">43秒。音が出ます（字幕つき）</p>
+<div class="player">
+  <video src="video/3min_v2.mp4" controls playsinline preload="metadata" poster="video/3min_v2_poster.jpg" style="display:block;width:100%;height:auto;background:#000"></video>
+</div>
+<p class="src">中身は資生堂が公開している情報より。絵・声・音楽はAIで作ったものです。<a href="care.html">文字で読むやり方 →</a></p>
+
+<!-- ④ 悩み別 -->
+<h2>悩みごとに、まず1つ</h2>
+<p class="sub">どれも楽天で見ている物です。効き目の話はしていません</p>
+
+<div class="worry" id="bath">
+  <div class="worry-head"><img src="it_order.png" alt="化粧水と乳液のボトル"><h3>お風呂上がり、<br>自分の番がいつも最後</h3></div>
+  <p class="talk">体を拭いたら、すぐ子どもの番。自分の顔に戻るころには、もう乾いてる。そんな夜のために、1個で終わる物を手の届く所に。</p>
+  <div class="tip"><span class="lab">メモ</span><span>化粧水 → 乳液の順番。迷ったらここに戻る（花王）</span></div>
+  <div class="pick">
+    <div class="noimg">画像なし</div>
+    <div><span class="badge">1個で終わらせたい夜に</span>
+      <div class="brand">PICOMONTE</div><div class="name">オールインワンジェル 180g（ボタニカル）</div>
+      <p class="why">ポンプ式なので、スパチュラを探さなくていい</p>
+      <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00r97bo.9mern6d0.g00r97bo.9mero959/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-cueb%2Fbota-ag%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-cueb%2Fi%2F10004890%2F&amp;rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
   </div>
 </div>
-<div class="band">洗顔<span class="n">2</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3500-3999/3670-11.jpg?_ex=300x300" alt="洗顔パウダー">
-  <div class="body">
-    <div class="brand">ファンケル</div>
-    <div class="name">洗顔パウダー</div>
-    <p class="spec"><b>1,320円</b></p>
-    <p class="rev"><span class="star">★ 4.79</span><span>楽天のレビュー 2,939件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3670-11%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009026%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">ティースプーン1杯で、1本およそ60回分。泡立てネットは100均のを使っています</p>
+
+<div class="worry" id="night">
+  <div class="worry-head"><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="14" fill="#E4E8F1"/><path d="M44 16a20 20 0 1 0 12 34a16 16 0 1 1 -12 -34z" fill="#5B6B8C"/><circle cx="20" cy="20" r="2.2" fill="#5B6B8C"/><circle cx="54" cy="56" r="1.8" fill="#5B6B8C"/></svg><h3>寝かしつけで、<br>そのまま寝落ち</h3></div>
+  <p class="talk">化粧水をつけずに寝た日、何回もあります。座ったまま片手で出せる物を、寝室に行く前の場所に置いておく作戦。</p>
+  <div class="tip"><span class="lab">メモ</span><span>化粧品は温度の変化が少ない場所に。冷蔵庫はすすめられていない（花王）</span></div>
+  <div class="pick">
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt="プリマモイスト ローション">
+    <div><span class="badge">片手で出せる</span>
+      <div class="brand">アテニア</div><div class="name">プリマモイスト ローション</div>
+      <p class="why">2〜3プッシュで1回分。つめかえ用もあります</p>
+      <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157617%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000239%2F&amp;rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
   </div>
 </div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/116228_thumb_v2.jpg?_ex=300x300" alt="コンフォートムースウォッシュ">
-  <div class="body">
-    <div class="brand">アテニア</div>
-    <div class="name">コンフォートムースウォッシュ</div>
-    <p class="spec"><b>1,430円</b>　ボトル／つめかえ用</p>
-    <p class="rev"><span class="star">★ 4.59</span><span>楽天のレビュー 814件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F116228%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000615%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">ワンプッシュで泡が出るタイプ。2〜3プッシュで1回分です。泡立てる時間がない朝に</p>
+
+<div class="worry" id="morning">
+  <div class="worry-head"><img src="it_cheek.png" alt="顔と両ほおの印"><h3>朝、鏡の前は<br>3分だけ</h3></div>
+  <p class="talk">起こして、ごはんで、洗濯。鏡の前にいられるのは3分。最後のひと塗りまで、そこに入れたい。冬は洗面所が寒いので、顔だけ洗って、つけるのは部屋に戻ってから。</p>
+  <div class="tip"><span class="lab">メモ</span><span>泡は、皮脂の多い額・小鼻から（資生堂）</span></div>
+  <div class="pick">
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/thum/165204_2506.jpg?_ex=300x300" alt="陽断UV50 ブライト&amp;プロテクト クリーム">
+    <div><span class="badge">朝の最後のひと塗り</span>
+      <div class="brand">アテニア</div><div class="name">陽断UV50 ブライト&amp;プロテクト クリーム</div>
+      <p class="why">朝のお手入れの最後に、パール粒大をひと塗り。40gでおよそ2か月半</p>
+      <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F165204%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000284%2F&amp;rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
   </div>
 </div>
-<div class="band">化粧水<span class="n">2</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt="プリマモイスト ローション">
-  <div class="body">
-    <div class="brand">アテニア</div>
-    <div class="name">プリマモイスト ローション</div>
-    <p class="spec"><b>2,255円</b>　ボトル／つめかえ</p>
-    <p class="rev"><span class="star">★ 4.74</span><span>楽天のレビュー 1,674件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157617%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000239%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">2〜3プッシュで1回分。この値段はつめかえ用（140mL）のものです</p>
+
+<div class="worry" id="hands">
+  <div class="worry-head"><img src="it_knuckle.png" alt="指先のクリーム"><h3>手と唇が、<br>冬はカサカサ</h3></div>
+  <p class="talk">手は1日に何回も水に当たる。唇は朝いちばんに気づく。どっちも、すぐ手に取れる所に置き場所を決めておくと、忘れにくい。</p>
+  <div class="tip"><span class="lab">メモ</span><span>ハンドクリームは「人差し指の先から第1関節まで」（コーセー）。パッケージに書いてあれば、そちらが正</span></div>
+  <div class="pick">
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/allna/top/905b072wnfzkl.jpg?_ex=300x300" alt="ハンドクリーム">
+    <div><span class="badge">手</span>
+      <div class="brand">オルナ オーガニック</div><div class="name">ハンドクリーム</div>
+      <p class="why">43gで、天然アロマの香りがついています</p>
+      <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00t45po.9mern46a.g00t45po.9mero9eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2F905b072wnfzkl%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000265%2F&amp;rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
+  </div>
+  <div class="pick">
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt="リップクリーム">
+    <div><span class="badge">唇</span>
+      <div class="brand">ファンケル</div><div class="name">リップクリーム</div>
+      <p class="why">千円いかないので、毎年買いやすい</p>
+      <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3090-01%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000233%2F&amp;rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
   </div>
 </div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3500-3999/3742-31.jpg?_ex=300x300" alt="モイストリファイン 化粧液">
-  <div class="body">
-    <div class="brand">ファンケル</div>
-    <div class="name">モイストリファイン 化粧液</div>
-    <p class="spec"><b>1,540円</b></p>
-    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 953件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3742-31%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009885%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">30mLでおよそ30日分。100円玉1枚分が目安です。開封後は60日以内に使い切ります</p>
-  </div>
+
+<!-- ⑤ まず3つ -->
+<h2>迷ったら、まずこの3つ</h2>
+<p class="sub">全部そろえなくて大丈夫。1つずつで</p>
+<div class="three">
+  <a href="#night"><span class="n">1</span><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt=""><span class="what">化粧水</span>片手で出せる物</a>
+  <a href="#bath"><span class="n">2</span><div class="noimg">画像なし</div><span class="what">1個で終わる物</span>寝落ちしそうな夜用</a>
+  <a href="#hands"><span class="n">3</span><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt=""><span class="what">リップ</span>ポケットに1本</a>
 </div>
-<div class="band">乳液<span class="n">1</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/thum/157714_2405.jpg?_ex=300x300" alt="プリマモイスト デイエマルジョン">
-  <div class="body">
-    <div class="brand">アテニア</div>
-    <div class="name">プリマモイスト デイエマルジョン</div>
-    <p class="spec"><b>1,815円</b>　ボトル／つめかえ</p>
-    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 784件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157714%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000244%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">朝、化粧水のあとに2〜3プッシュ。日中用の乳液です。この値段はつめかえ用（50mL）のものです</p>
-  </div>
-</div>
-<div class="band">オールインワン<span class="n">1</span></div>
-<div class="card">
-  <div class="noimg">写真なし</div>
-  <div class="body">
-    <div class="brand">PICOMONTE</div>
-    <div class="name">オールインワンジェル 180g（ボタニカル）</div>
-    <p class="spec"><b>1,000円</b></p>
-    <p class="rev"><span class="star">★ 4.35</span><span>楽天のレビュー 846件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00r97bo.9mern6d0.g00r97bo.9mero959/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-cueb%2Fbota-ag%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-cueb%2Fi%2F10004890%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">スパチュラを探さなくていいだけで、朝がちがう。ポンプ式にしてから、だいぶ楽になりました</p>
-  </div>
-</div>
-<div class="band">日やけ止め<span class="n">2</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/thum/165204_2506.jpg?_ex=300x300" alt="陽断UV50 ブライト&プロテクト クリーム">
-  <div class="body">
-    <div class="brand">アテニア</div>
-    <div class="name">陽断UV50 ブライト&プロテクト クリーム</div>
-    <p class="spec"><b>1,980円</b>　SPF50+・PA++++</p>
-    <p class="rev"><span class="star">★ 4.67</span><span>楽天のレビュー 1,087件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F165204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000284%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">朝のお手入れの最後に、パール粒大をひと塗り。40gでおよそ2か月半もちます</p>
-  </div>
-</div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3200-31.jpg?_ex=300x300" alt="スキンケアベース ラスティングUV">
-  <div class="body">
-    <div class="brand">ファンケル</div>
-    <div class="name">スキンケアベース ラスティングUV</div>
-    <p class="spec"><b>2,200円</b>　SPF34・PA+++</p>
-    <p class="rev"><span class="star">★ 4.59</span><span>楽天のレビュー 183件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2Fsclasting%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10010310%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">SPF34・PA+++の化粧下地。日やけ止めのあとに重ねることもできます。2層式なので、よく振ってから</p>
-  </div>
-</div>
-<div class="band">フェイスパウダー<span class="n">1</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/silkpowder-mk2.jpg?_ex=300x300" alt="シルク100% フェイスパウダー 7g">
-  <div class="body">
-    <div class="brand">シルクパウダー</div>
-    <div class="name">シルク100% フェイスパウダー 7g</div>
-    <p class="spec"><b>935円</b></p>
-    <p class="rev"><span class="star">★ 4.45</span><span>楽天のレビュー 1,569件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00ps7eo.9mernea9.g00ps7eo.9mero577/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2Fsilkpowder20%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000961%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">夜、これだけはたいて寝る日がある。さらさらして、朝までそのまま。ただ、原料の匂いが少しあります</p>
-  </div>
-</div>
-<div class="band">リップ<span class="n">4</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt="リップクリーム">
-  <div class="body">
-    <div class="brand">ファンケル</div>
-    <div class="name">リップクリーム</div>
-    <p class="spec"><b>990円</b>　1.9g</p>
-    <p class="rev"><span class="star">★ 4.7</span><span>楽天のレビュー 389件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3090-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000233%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">千円いかないので、毎年買う分にはこの値段です</p>
-  </div>
-</div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3091-01.jpg?_ex=300x300" alt="リップトリートメント">
-  <div class="body">
-    <div class="brand">ファンケル</div>
-    <div class="name">リップトリートメント</div>
-    <p class="spec"><b>1,320円</b></p>
-    <p class="rev"><span class="star">★ 4.73</span><span>楽天のレビュー 339件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3091-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000232%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">8gでおよそ80回分。小豆粒1個分が目安です。無香料です</p>
-  </div>
-</div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/houseofrose-shop/cabinet/item/ohbaby_series/44863-001.jpg?_ex=300x300" alt="Oh!Baby スクラブリップバーム">
-  <div class="body">
-    <div class="brand">ハウス オブ ローゼ</div>
-    <div class="name">Oh!Baby スクラブリップバーム</div>
-    <p class="spec"><b>1,100円</b>　4g・無色</p>
-    <p class="rev"><span class="star">★ 4.62</span><span>楽天のレビュー 185件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00u1gbo.9merndf2.g00u1gbo.9mero848/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhouseofrose-shop%2F44863%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhouseofrose-shop%2Fi%2F10000028%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">2〜3mmくり出して、唇をこすり合わせるだけ。洗い流さなくていいタイプです</p>
-  </div>
-</div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/thum/140604_2409.jpg?_ex=300x300" alt="エンリッチリップオイル">
-  <div class="body">
-    <div class="brand">アテニア</div>
-    <div class="name">エンリッチリップオイル</div>
-    <p class="spec"><b>1,540円</b></p>
-    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 135件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F140604%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000357%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">7.8gでおよそ2か月分。ヘラ型のスパチュラが付いています。ダマスクローズのほのかな香り</p>
-  </div>
-</div>
-<div class="band">ハンドクリーム<span class="n">1</span></div>
-<div class="card">
-  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/allna/top/905b072wnfzkl.jpg?_ex=300x300" alt="ハンドクリーム">
-  <div class="body">
-    <div class="brand">オルナ オーガニック</div>
-    <div class="name">ハンドクリーム</div>
-    <p class="spec"><b>1,100円</b></p>
-    <p class="rev"><span class="star">★ 4.7</span><span>楽天のレビュー 749件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00t45po.9mern46a.g00t45po.9mero9eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2F905b072wnfzkl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000265%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">化粧水と同じところのもの。43gで、天然アロマの香りがついています</p>
-  </div>
+
+<!-- ⑥ ほかのページ -->
+<h2>ほかのページ</h2>
+<div class="doors">
+  <a class="door" href="fuyu.html"><img src="it_autumn.png" alt=""><span>冬に、みんなに聞いたこと</span></a>
+  <a class="door" href="care.html"><img src="it_rinse.png" alt=""><span>3分で終わるスキンケア（文字で読むほう）</span></a>
+  <a class="door" href="100kin.html"><img src="k_band.png" alt=""><span>ここは100均でいい（道具のほう）</span></a>
+  <a class="door" href="list.html"><img src="it_shelf.png" alt=""><span>楽天で見ているスキンケア（ぜんぶの一覧）</span></a>
 </div>
 
 <div class="note">
-    <p>※ このページには<b>楽天アフィリエイトのリンク</b>が含まれます。ここから購入されると、売上の一部が運営者に入ることがあります。</p>
-    <p>※ 効き目や効果については書いていません。肌に合うかどうかは人によって違います。合わないときは使用をやめてください。</p>
-    <p>※ 星の数とレビュー件数は<b>楽天市場のもの</b>です。<b>レビューの文章は載せていません。</b></p>
-    <p>※ 値段・星・件数は <b>2026年11月21日</b> に楽天市場で見たものです。変わることがあります。</p>
-  </div>
-
-<footer>
-  <p><b>どれを載せるか</b>は、わたしの基準（上の「どう選んだか」）で決めました。<b>並び順</b>は、種類ごとに楽天市場のレビュー件数が多い順です。<b>順位ではありません。</b></p>
-  <p>テストや採点はしていません。星の数とレビュー件数は楽天市場の数字をそのまま書いたもので、<b>レビューの文章は引用していません</b>。</p>
-  <p>化粧品は人によって合う合わないがあります。合わないときは使用をやめてください。</p>
-  <p>2026年11月21日 時点 ／ <a href="care.html">3分で終わるスキンケア（やり方のほう）</a> ／ <a href="100kin.html">ここは100均でいい</a></p>
-</footer>
+  <p>※ このページには<b>楽天アフィリエイトのリンク</b>が含まれます。ここから購入されると、売上の一部が運営者に入ることがあります。</p>
+  <p>※ 効き目や効果については書いていません。肌に合うかどうかは人によって違います。合わないときは使用をやめてください。</p>
+  <p>※ 「メモ」と動画の中身は、各メーカーが公開している情報をもとにしています。値段や在庫は、楽天市場のページで確かめてください。</p>
+  <p>※ イラスト・アイコンと、動画の絵・声・音楽は、AIで作ったものです。商品の画像は楽天市場の物です。</p>
+</div>
+<footer>2026年12月 時点 ／ あかり（34歳・共働き・姉妹の母）</footer>
 
 </div>
+
+
