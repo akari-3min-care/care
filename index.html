@@ -119,6 +119,10 @@ h2{font-size:1.18rem;margin:46px 0 6px}
 .note{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.78rem;line-height:1.85;color:var(--muted);margin:40px 0 0}
 .note p{margin:0 0 6px}.note p:last-child{margin:0}
 footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted)}
+
+/* マーカー（2026-12-22） */
+.mk{background:linear-gradient(transparent 58%,#FBE7A1 58%);padding:0 2px;color:var(--ink);font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mk{background:linear-gradient(transparent 58%,#6B5A2A 58%)}}
 </style>
 
 <div class="wrap">
@@ -178,17 +182,17 @@ footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted)}
 
 <!-- ④ 悩み別 -->
 <h2>悩みごとに、まず1つ</h2>
-<p class="sub">どれも楽天で見ている物です。効き目の話はしていません</p>
+<p class="sub">どれも楽天で見ている物です。<span class="mk">効き目の話はしていません</span></p>
 
 <div class="worry" id="bath">
   <div class="worry-head"><img src="it_order.png" alt="化粧水と乳液のボトル"><h3>お風呂上がり、<br>自分の番がいつも最後</h3></div>
   <p class="talk">体を拭いたら、すぐ子どもの番。自分の顔に戻るころには、もう乾いてる。そんな夜のために、1個で終わる物を手の届く所に。</p>
   <div class="tip"><span class="lab">メモ</span><span>化粧水 → 乳液の順番。迷ったらここに戻る（花王）</span></div>
   <div class="pick">
-    <div class="noimg">画像なし</div>
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/03419697/botagel/botaag25_bota.jpg?_ex=300x300" alt="オールインワンジェル">
     <div><span class="badge">1個で終わらせたい夜に</span>
       <div class="brand">PICOMONTE</div><div class="name">オールインワンジェル 180g（ボタニカル）</div>
-      <p class="why">ポンプ式なので、スパチュラを探さなくていい</p>
+      <p class="why">パウチ式なので、スパチュラを探さなくていい</p>
       <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00r97bo.9mern6d0.g00r97bo.9mero959/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-cueb%2Fbota-ag%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-cueb%2Fi%2F10004890%2F&amp;rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
   </div>
 </div>
@@ -241,11 +245,11 @@ footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted)}
 
 <!-- ⑤ まず3つ -->
 <h2>迷ったら、まずこの3つ</h2>
-<p class="sub">全部そろえなくて大丈夫。1つずつで</p>
+<p class="sub"><span class="mk">全部そろえなくて大丈夫</span>。1つずつで</p>
 <div class="three">
-  <a href="#night"><span class="n">1</span><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt=""><span class="what">化粧水</span>片手で出せる物</a>
-  <a href="#bath"><span class="n">2</span><div class="noimg">画像なし</div><span class="what">1個で終わる物</span>寝落ちしそうな夜用</a>
-  <a href="#hands"><span class="n">3</span><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt=""><span class="what">リップ</span>ポケットに1本</a>
+  <a href="#night"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt=""><span class="what">化粧水</span>片手で出せる物</a>
+  <a href="#bath"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/03419697/botagel/botaag25_bota.jpg?_ex=300x300" alt=""><span class="what">1個で終わる物</span>お風呂上がり用</a>
+  <a href="#hands"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt=""><span class="what">リップ</span>ポケットに1本</a>
 </div>
 
 <!-- ⑥ ほかのページ -->
@@ -253,7 +257,6 @@ footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted)}
 <div class="doors">
   <a class="door" href="fuyu.html"><img src="it_autumn.png" alt=""><span>冬に、みんなに聞いたこと</span></a>
   <a class="door" href="care.html"><img src="it_rinse.png" alt=""><span>3分で終わるスキンケア（文字で読むほう）</span></a>
-  <a class="door" href="100kin.html"><img src="k_band.png" alt=""><span>ここは100均でいい（道具のほう）</span></a>
   <a class="door" href="list.html"><img src="it_shelf.png" alt=""><span>楽天で見ているスキンケア（ぜんぶの一覧）</span></a>
 </div>
 

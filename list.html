@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
 :root{
-  --bg:#FAF7F2; --surface:#FFFFFF; --ink:#3F3431; --muted:#8A7B75;
+  --bg:#FAF7F2; --surface:#FFFFFF; --ink:#3F3431; --muted:#6F625C;
   --accent:#EFC7CB; --accent-deep:#C98B92; --line:#EAE2DA;
   --font-display:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;
   --font-body:"Noto Sans JP","Hiragino Sans",sans-serif;
@@ -70,6 +70,22 @@ h2{font-size:1.12rem;margin:44px 0 14px;padding-left:12px;border-left:3px solid 
 
 footer{margin:56px 0 40px;font-size:.78rem;color:var(--muted);line-height:1.85}
 footer a{color:var(--muted)}
+
+/* 見やすく直した所（2026-12-22） */
+.mk{background:linear-gradient(transparent 58%,#FBE7A1 58%);padding:0 2px;color:var(--ink);font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mk{background:linear-gradient(transparent 58%,#6B5A2A 58%)}}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:22px 0 0}
+.toc p{margin:0 0 8px;font-size:.82rem;color:var(--muted)}
+.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.toc a{display:inline-block;font-size:.86rem;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.toc a .n::after{content:"件"}
+.toc a .n{color:var(--accent-deep);font-weight:700;margin-left:4px;font-size:.78rem}
+.band{display:flex;align-items:baseline;gap:8px;font-family:var(--font-display);font-size:1.12rem;letter-spacing:.02em;color:var(--ink);background:none;border:0;border-bottom:2px solid var(--accent);border-radius:0;padding:0 0 6px;margin:46px 0 4px;scroll-margin-top:16px}
+.band .n{margin-left:0;font-family:var(--font-body);font-size:.78rem;font-weight:500;color:var(--muted)}
+.band .n::after{content:"件"}
+.why{margin:0 0 12px;padding:0;border:0;color:var(--ink);font-size:.86rem}
+.totop{display:block;text-align:right;font-size:.8rem;color:var(--muted);margin:10px 0 0}
+.totop a{color:var(--muted)}
 </style>
 
 <div class="wrap">
@@ -78,16 +94,18 @@ footer a{color:var(--muted)}
   <div class="who">あかり｜時間がない人の美容</div>
   <p class="prtop">【PR】このページには楽天アフィリエイトの広告（リンク）が含まれます</p>
   <h1>楽天で見ているスキンケア</h1>
-  <p class="lead">3分で終わらせたい人の目で選びました。<br><b>種類ごと</b>に分けて、それぞれ楽天市場のレビュー件数が多い順に並べています。</p>
+  <p class="lead">3分で終わらせたい人の目で選びました。<br><span class="mk">種類ごと</span>に分けて、それぞれ<span class="mk">楽天市場のレビュー件数が多い順</span>に並べています。</p>
   <a class="toplink" href="./">← トップへもどる</a>
 
 </div>
+
+<nav class="toc" id="top"><p>種類から探す</p><ul><li><a href="#c1">クレンジング<span class="n">1</span></a></li><li><a href="#c2">洗顔<span class="n">2</span></a></li><li><a href="#c3">化粧水<span class="n">2</span></a></li><li><a href="#c4">乳液<span class="n">1</span></a></li><li><a href="#c5">オールインワン<span class="n">1</span></a></li><li><a href="#c6">日やけ止め<span class="n">2</span></a></li><li><a href="#c7">フェイスパウダー<span class="n">1</span></a></li><li><a href="#c8">リップ<span class="n">4</span></a></li><li><a href="#c9">ハンドクリーム<span class="n">1</span></a></li></ul></nav>
 
 <h2>どう選んだか</h2>
 <div class="how">
   <dl>
     <dt>続けられる値段か</dt>
-    <dd>1本で終わるものより、来年も同じものを買えるかで見ています。</dd>
+    <dd>1本で終わるものより、<span class="mk">来年も同じものを買えるか</span>で見ています。</dd>
     <dt>朝でも間に合うか</dt>
     <dd>手に出してすぐなじむか。コットンが要るものは、朝のわたしには向きませんでした。</dd>
     <dt>詰め替えがあるか</dt>
@@ -95,28 +113,28 @@ footer a{color:var(--muted)}
   </dl>
 </div>
 
-<div class="band">クレンジング<span class="n">1</span></div>
+<h3 class="band" id="c1">クレンジング<span class="n">1</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3500-3999_2/3721-31_2603.jpg?_ex=300x300" alt="マイルドクレンジング オイル（つめかえ用）">
   <div class="body">
     <div class="brand">ファンケル</div>
     <div class="name">マイルドクレンジング オイル（つめかえ用）</div>
     <p class="spec"><b>1,870円</b></p>
-    <p class="rev"><span class="star">★ 4.85</span><span>楽天のレビュー 13,658件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3721-32%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009421%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.85</span><span>楽天のレビュー 13,723件</span></p>
     <p class="why">このページでレビューがいちばん多い商品です。115mLでおよそ57回分、2プッシュが目安です</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3721-32%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009421%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">洗顔<span class="n">2</span></div>
+<h3 class="band" id="c2">洗顔<span class="n">2</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3500-3999/3670-11.jpg?_ex=300x300" alt="洗顔パウダー">
   <div class="body">
     <div class="brand">ファンケル</div>
     <div class="name">洗顔パウダー</div>
     <p class="spec"><b>1,320円</b></p>
-    <p class="rev"><span class="star">★ 4.79</span><span>楽天のレビュー 2,939件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3670-11%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009026%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.79</span><span>楽天のレビュー 2,960件</span></p>
     <p class="why">ティースプーン1杯で、1本およそ60回分。泡立てネットは100均のを使っています</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3670-11%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009026%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
 <div class="card">
@@ -125,21 +143,21 @@ footer a{color:var(--muted)}
     <div class="brand">アテニア</div>
     <div class="name">コンフォートムースウォッシュ</div>
     <p class="spec"><b>1,430円</b>　ボトル／つめかえ用</p>
-    <p class="rev"><span class="star">★ 4.59</span><span>楽天のレビュー 814件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F116228%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000615%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.6</span><span>楽天のレビュー 839件</span></p>
     <p class="why">ワンプッシュで泡が出るタイプ。2〜3プッシュで1回分です。泡立てる時間がない朝に</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F116228%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000615%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">化粧水<span class="n">2</span></div>
+<h3 class="band" id="c3">化粧水<span class="n">2</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/157617_main_2606.jpg?_ex=300x300" alt="プリマモイスト ローション">
   <div class="body">
     <div class="brand">アテニア</div>
     <div class="name">プリマモイスト ローション</div>
     <p class="spec"><b>2,255円</b>　ボトル／つめかえ</p>
-    <p class="rev"><span class="star">★ 4.74</span><span>楽天のレビュー 1,674件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157617%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000239%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.74</span><span>楽天のレビュー 1,686件</span></p>
     <p class="why">2〜3プッシュで1回分。この値段はつめかえ用（140mL）のものです</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157617%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000239%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
 <div class="card">
@@ -148,45 +166,45 @@ footer a{color:var(--muted)}
     <div class="brand">ファンケル</div>
     <div class="name">モイストリファイン 化粧液</div>
     <p class="spec"><b>1,540円</b></p>
-    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 953件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3742-31%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009885%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 960件</span></p>
     <p class="why">30mLでおよそ30日分。100円玉1枚分が目安です。開封後は60日以内に使い切ります</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3742-31%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10009885%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">乳液<span class="n">1</span></div>
+<h3 class="band" id="c4">乳液<span class="n">1</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/thum/157714_2405.jpg?_ex=300x300" alt="プリマモイスト デイエマルジョン">
   <div class="body">
     <div class="brand">アテニア</div>
     <div class="name">プリマモイスト デイエマルジョン</div>
     <p class="spec"><b>1,815円</b>　ボトル／つめかえ</p>
-    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 784件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157714%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000244%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 785件</span></p>
     <p class="why">朝、化粧水のあとに2〜3プッシュ。日中用の乳液です。この値段はつめかえ用（50mL）のものです</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F157714%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000244%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">オールインワン<span class="n">1</span></div>
+<h3 class="band" id="c5">オールインワン<span class="n">1</span></h3>
 <div class="card">
-  <div class="noimg">写真なし</div>
+  <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/a-cueb/cabinet/03419697/botagel/botaag25_bota.jpg?_ex=300x300" alt="オールインワンジェル 180g（ボタニカル）">
   <div class="body">
     <div class="brand">PICOMONTE</div>
     <div class="name">オールインワンジェル 180g（ボタニカル）</div>
-    <p class="spec"><b>1,000円</b></p>
-    <p class="rev"><span class="star">★ 4.35</span><span>楽天のレビュー 846件</span></p>
+    <p class="spec">値段は楽天市場のページで</p>
+    <p class="rev"><span class="star">★ 4.35</span><span>楽天のレビュー 848件</span></p>
+    <p class="why">パウチ式なので、スパチュラを探さなくていい</p>
     <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00r97bo.9mern6d0.g00r97bo.9mero959/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-cueb%2Fbota-ag%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-cueb%2Fi%2F10004890%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">スパチュラを探さなくていいだけで、朝がちがう。ポンプ式にしてから、だいぶ楽になりました</p>
   </div>
 </div>
-<div class="band">日やけ止め<span class="n">2</span></div>
+<h3 class="band" id="c6">日やけ止め<span class="n">2</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/thum/165204_2506.jpg?_ex=300x300" alt="陽断UV50 ブライト&プロテクト クリーム">
   <div class="body">
     <div class="brand">アテニア</div>
     <div class="name">陽断UV50 ブライト&プロテクト クリーム</div>
     <p class="spec"><b>1,980円</b>　SPF50+・PA++++</p>
-    <p class="rev"><span class="star">★ 4.67</span><span>楽天のレビュー 1,087件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F165204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000284%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.67</span><span>楽天のレビュー 1,092件</span></p>
     <p class="why">朝のお手入れの最後に、パール粒大をひと塗り。40gでおよそ2か月半もちます</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F165204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000284%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
 <div class="card">
@@ -195,33 +213,33 @@ footer a{color:var(--muted)}
     <div class="brand">ファンケル</div>
     <div class="name">スキンケアベース ラスティングUV</div>
     <p class="spec"><b>2,200円</b>　SPF34・PA+++</p>
-    <p class="rev"><span class="star">★ 4.59</span><span>楽天のレビュー 183件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2Fsclasting%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10010310%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.58</span><span>楽天のレビュー 192件</span></p>
     <p class="why">SPF34・PA+++の化粧下地。日やけ止めのあとに重ねることもできます。2層式なので、よく振ってから</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2Fsclasting%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10010310%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">フェイスパウダー<span class="n">1</span></div>
+<h3 class="band" id="c7">フェイスパウダー<span class="n">1</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/silkpowder-mk2.jpg?_ex=300x300" alt="シルク100% フェイスパウダー 7g">
   <div class="body">
     <div class="brand">シルクパウダー</div>
     <div class="name">シルク100% フェイスパウダー 7g</div>
-    <p class="spec"><b>935円</b></p>
-    <p class="rev"><span class="star">★ 4.45</span><span>楽天のレビュー 1,569件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00ps7eo.9mernea9.g00ps7eo.9mero577/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2Fsilkpowder20%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000961%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="spec"><b>935円</b>　詰め替え用（ケース・パフなし）</p>
+    <p class="rev"><span class="star">★ 4.46</span><span>楽天のレビュー 1,575件</span></p>
     <p class="why">夜、これだけはたいて寝る日がある。さらさらして、朝までそのまま。ただ、原料の匂いが少しあります</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00ps7eo.9mernea9.g00ps7eo.9mero577/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2Fsilkpowder20%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000961%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">リップ<span class="n">4</span></div>
+<h3 class="band" id="c8">リップ<span class="n">4</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=300x300" alt="リップクリーム">
   <div class="body">
     <div class="brand">ファンケル</div>
     <div class="name">リップクリーム</div>
     <p class="spec"><b>990円</b>　1.9g</p>
-    <p class="rev"><span class="star">★ 4.7</span><span>楽天のレビュー 389件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3090-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000233%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.7</span><span>楽天のレビュー 390件</span></p>
     <p class="why">千円いかないので、毎年買う分にはこの値段です</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3090-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000233%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
 <div class="card">
@@ -230,9 +248,9 @@ footer a{color:var(--muted)}
     <div class="brand">ファンケル</div>
     <div class="name">リップトリートメント</div>
     <p class="spec"><b>1,320円</b></p>
-    <p class="rev"><span class="star">★ 4.73</span><span>楽天のレビュー 339件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3091-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000232%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.73</span><span>楽天のレビュー 340件</span></p>
     <p class="why">8gでおよそ80回分。小豆粒1個分が目安です。無香料です</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00sms5o.9mernb58.g00sms5o.9merod3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3091-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000232%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
 <div class="card">
@@ -241,9 +259,9 @@ footer a{color:var(--muted)}
     <div class="brand">ハウス オブ ローゼ</div>
     <div class="name">Oh!Baby スクラブリップバーム</div>
     <p class="spec"><b>1,100円</b>　4g・無色</p>
-    <p class="rev"><span class="star">★ 4.62</span><span>楽天のレビュー 185件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00u1gbo.9merndf2.g00u1gbo.9mero848/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhouseofrose-shop%2F44863%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhouseofrose-shop%2Fi%2F10000028%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.63</span><span>楽天のレビュー 192件</span></p>
     <p class="why">2〜3mmくり出して、唇をこすり合わせるだけ。洗い流さなくていいタイプです</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00u1gbo.9merndf2.g00u1gbo.9mero848/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhouseofrose-shop%2F44863%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhouseofrose-shop%2Fi%2F10000028%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
 <div class="card">
@@ -252,36 +270,37 @@ footer a{color:var(--muted)}
     <div class="brand">アテニア</div>
     <div class="name">エンリッチリップオイル</div>
     <p class="spec"><b>1,540円</b></p>
-    <p class="rev"><span class="star">★ 4.69</span><span>楽天のレビュー 135件</span></p>
-    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F140604%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000357%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
+    <p class="rev"><span class="star">★ 4.66</span><span>楽天のレビュー 139件</span></p>
     <p class="why">7.8gでおよそ2か月分。ヘラ型のスパチュラが付いています。ダマスクローズのほのかな香り</p>
+    <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00tna6o.9merne6c.g00tna6o.9mero3ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F140604%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fattenir%2Fi%2F10000357%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
   </div>
 </div>
-<div class="band">ハンドクリーム<span class="n">1</span></div>
+<h3 class="band" id="c9">ハンドクリーム<span class="n">1</span></h3>
 <div class="card">
   <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/allna/top/905b072wnfzkl.jpg?_ex=300x300" alt="ハンドクリーム">
   <div class="body">
     <div class="brand">オルナ オーガニック</div>
     <div class="name">ハンドクリーム</div>
-    <p class="spec"><b>1,100円</b></p>
-    <p class="rev"><span class="star">★ 4.7</span><span>楽天のレビュー 749件</span></p>
+    <p class="spec"><b>2,200円</b>　1個・43g</p>
+    <p class="rev"><span class="star">★ 4.7</span><span>楽天のレビュー 759件</span></p>
+    <p class="why">43gで、天然アロマの香りがついています</p>
     <a class="go" href="https://hb.afl.rakuten.co.jp/hgc/g00t45po.9mern46a.g00t45po.9mero9eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2F905b072wnfzkl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000265%2F&rafcid=wsc_i_is_d6ca3db3-7718-4ca9-9b12-793de0ae759e" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a>
-    <p class="why">化粧水と同じところのもの。43gで、天然アロマの香りがついています</p>
   </div>
 </div>
 
+<p class="totop"><a href="#top">↑ 種類から探すへ戻る</a></p>
 <div class="note">
     <p>※ このページには<b>楽天アフィリエイトのリンク</b>が含まれます。ここから購入されると、売上の一部が運営者に入ることがあります。</p>
     <p>※ 効き目や効果については書いていません。肌に合うかどうかは人によって違います。合わないときは使用をやめてください。</p>
     <p>※ 星の数とレビュー件数は<b>楽天市場のもの</b>です。<b>レビューの文章は載せていません。</b></p>
-    <p>※ 値段・星・件数は <b>2026年11月21日</b> に楽天市場で見たものです。変わることがあります。</p>
+    <p>※ 値段・星・件数は <b>2026年12月22日</b> に楽天市場で見たものです。変わることがあります。</p>
   </div>
 
 <footer>
-  <p><b>どれを載せるか</b>は、わたしの基準（上の「どう選んだか」）で決めました。<b>並び順</b>は、種類ごとに楽天市場のレビュー件数が多い順です。<b>順位ではありません。</b></p>
-  <p>テストや採点はしていません。星の数とレビュー件数は楽天市場の数字をそのまま書いたもので、<b>レビューの文章は引用していません</b>。</p>
+  <p><b>どれを載せるか</b>は、わたしの基準（上の「どう選んだか」）で決めました。<b>並び順</b>は、種類ごとに楽天市場のレビュー件数が多い順です。<span class="mk">順位ではありません。</span></p>
+  <p>テストや採点はしていません。星の数とレビュー件数は楽天市場の数字をそのまま書いたもので、<span class="mk">レビューの文章は引用していません</span>。</p>
   <p>化粧品は人によって合う合わないがあります。合わないときは使用をやめてください。</p>
-  <p>2026年11月21日 時点 ／ <a href="care.html">3分で終わるスキンケア（やり方のほう）</a> ／ <a href="100kin.html">ここは100均でいい</a></p>
+  <p>2026年12月22日 時点 ／ <a href="care.html">3分で終わるスキンケア（やり方のほう）</a></p>
 </footer>
 
 </div>
