@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>インスタで紹介した家具｜あかり</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="あかり｜時間がない人の美容">
+<meta property="og:title" content="インスタで紹介した家具">
+<meta property="og:description" content="Instagram（あかり｜整える暮らし）で紹介した家具のまとめです。">
+<meta property="og:url" content="https://akari-3min-care.github.io/care/kagu.html">
+<meta property="og:image" content="https://akari-3min-care.github.io/care/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#FAF7F2; --surface:#FFFFFF; --ink:#3F3431; --muted:#8A7B75;
+  --accent:#EFC7CB; --accent-deep:#C98B92; --line:#EAE2DA; --night:#5B6B8C; --night-soft:#E4E8F1; --skin:#F3D9C4;
+  --font-display:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;
+  --font-body:"Noto Sans JP","Hiragino Sans",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#211C1A; --surface:#2B2422; --ink:#F0E8E3; --muted:#AD9C94;
+  --accent:#6E4F52; --accent-deep:#E8B2B9; --line:#3B322F; --night:#A9B8D6; --night-soft:#2E3341; color-scheme:dark;}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.85;margin:0;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance}
+a{color:inherit}
+.who{font-size:.78rem;letter-spacing:.14em;color:var(--muted);display:flex;align-items:center;gap:10px;margin:28px 0 12px}
+.who::after{content:"";flex:1;height:1px;background:var(--line)}
+.prtop{display:inline-block;font-size:.78rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin:0 0 18px}
+svg text{font-family:var(--font-display)}
+
+/* ① 最初の一言 */
+.hero{background:var(--night-soft);border-radius:24px;padding:26px 20px 18px;overflow:hidden}
+.hero h1{font-size:1.55rem;line-height:1.5}
+.hero p{margin:12px 0 0;font-size:.93rem;color:var(--muted)}
+.hero svg{display:block;width:100%;height:auto;margin-top:14px}
+.hero .st{opacity:0;animation:pop .6s ease forwards}
+.hero .st1{animation-delay:.3s}.hero .st2{animation-delay:1.1s}.hero .st3{animation-delay:1.9s}.hero .st4{animation-delay:2.9s}
+.hero .dash{stroke-dasharray:480;stroke-dashoffset:480;animation:draw 3s ease forwards .2s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+h2{font-size:1.18rem;margin:46px 0 6px}
+.sub{font-size:.86rem;color:var(--muted);margin:0 0 14px}
+
+/* ② 悩みのタイル */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 12px;text-decoration:none;font-size:.9rem;line-height:1.5}
+.tile:hover{border-color:var(--accent-deep)}
+.tile img,.tile svg{width:64px;height:64px;object-fit:contain}
+.tile b{font-family:var(--font-display);font-size:.95rem}
+
+/* ③ 動く図解（スライド） */
+.player{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.stage{position:relative;aspect-ratio:4/5;max-height:560px;width:100%;background:linear-gradient(180deg,var(--night-soft),var(--bg))}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 18px 22px;opacity:0;transition:opacity .5s ease;pointer-events:none}
+.slide.on{opacity:1}
+.slide svg{width:min(100%,360px);height:auto}
+.slide .cap{font-family:var(--font-display);font-size:1.15rem;text-align:center;line-height:1.5;margin-top:10px}
+.slide .cap small{display:block;font-family:var(--font-body);font-size:.78rem;color:var(--muted);margin-top:4px}
+.slide .step{position:absolute;top:14px;left:16px;font-size:.75rem;font-weight:700;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:999px;padding:1px 10px;background:var(--surface)}
+.clock{position:absolute;top:12px;right:14px;font-family:var(--font-display);font-size:.95rem;background:var(--surface);border-radius:999px;padding:2px 12px;border:1px solid var(--line)}
+.bars{display:flex;gap:4px;padding:10px 14px 0}
+.bars span{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.bars span i{display:block;height:100%;width:0;background:var(--accent-deep)}
+.ctrl{display:flex;justify-content:space-between;align-items:center;padding:8px 14px 12px;font-size:.82rem;color:var(--muted)}
+.ctrl button{font:inherit;font-size:.82rem;color:var(--ink);background:none;border:1px solid var(--accent-deep);border-radius:999px;padding:4px 14px;cursor:pointer}
+/* スライド内の小さな動き */
+.slide.on .bob{animation:bob 1.6s ease-in-out infinite}
+.slide.on .drip{animation:drip 1.2s ease-in infinite}
+.slide.on .hand{animation:press 1.4s ease-in-out infinite}
+.slide.on .tw{animation:tw 1.8s ease-in-out infinite}
+.slide.on .seq{opacity:0;animation:pop .5s ease forwards}
+.slide.on .q1{animation-delay:.2s}.slide.on .q2{animation-delay:.6s}.slide.on .q3{animation-delay:1s}.slide.on .q4{animation-delay:1.4s}.slide.on .q5{animation-delay:1.8s}.slide.on .q6{animation-delay:2.2s}.slide.on .q7{animation-delay:2.6s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes drip{0%{transform:translateY(0);opacity:1}100%{transform:translateY(26px);opacity:0}}
+@keyframes press{50%{transform:translate(4px,4px)}}
+@keyframes tw{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero .st,.slide .seq{opacity:1}.hero .dash{stroke-dashoffset:0}}
+
+.src{font-size:.74rem;color:var(--muted);margin:8px 2px 0}
+
+/* ④ 悩み別 */
+.worry{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px 18px;margin-top:16px;scroll-margin-top:16px}
+.worry-head{display:flex;gap:14px;align-items:center}
+.worry-head img,.worry-head svg{width:72px;height:72px;flex:0 0 72px;object-fit:contain;border-radius:14px;background:var(--bg)}
+.worry-head h3{font-size:1.05rem;line-height:1.5}
+.talk{font-size:.92rem;margin:14px 0 0}
+.tip{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:.88rem;line-height:1.7}
+.tip .lab{flex:0 0 auto;font-size:.72rem;font-weight:700;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:999px;padding:1px 9px;margin-top:2px}
+.pick{display:flex;gap:14px;align-items:center;border-top:1px dashed var(--line);margin-top:14px;padding-top:14px}
+.pick img,.pick .noimg{width:72px;height:72px;flex:0 0 72px;object-fit:contain;border-radius:10px;background:#fff}
+.noimg{border:1px dashed var(--line);display:grid;place-items:center;font-size:.7rem;color:var(--muted)}
+.pick .brand{font-size:.74rem;color:var(--muted);letter-spacing:.05em}
+.pick .name{font-family:var(--font-display);font-size:.98rem;line-height:1.4;margin:2px 0 4px}
+.pick .why{font-size:.8rem;color:var(--muted);margin:0 0 8px;line-height:1.6}
+.go{display:inline-block;font-size:.82rem;text-decoration:none;color:var(--ink);border:1px solid var(--accent-deep);border-radius:999px;padding:5px 14px}
+.go:hover{background:var(--accent)}
+.badge{display:inline-block;font-size:.68rem;background:var(--accent);color:#3F3431;border-radius:999px;padding:1px 9px;margin-bottom:4px;font-weight:700}
+
+/* ⑤ まず3つ */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.three a{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-decoration:none;font-size:.78rem;line-height:1.45}
+.three img,.three .noimg{width:64px;height:64px;object-fit:contain;border-radius:10px;background:#fff;margin-bottom:6px}
+.three .n{font-family:var(--font-display);font-size:1.2rem;color:var(--accent-deep);line-height:1}
+.three .what{font-weight:700;margin:4px 0 2px;font-size:.86rem}
+
+/* ⑥ 入口 */
+.doors{display:grid;gap:10px}
+.door{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;text-decoration:none;font-size:.92rem}
+.door img{width:44px;height:44px;object-fit:contain}
+.door span{flex:1}
+.door::after{content:"→";color:var(--accent-deep)}
+
+.note{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.78rem;line-height:1.85;color:var(--muted);margin:40px 0 0}
+.note p{margin:0 0 6px}.note p:last-child{margin:0}
+footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted)}
+
+/* マーカー（2026-12-22） */
+.mk{background:linear-gradient(transparent 58%,#FBE7A1 58%);padding:0 2px;color:var(--ink);font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mk{background:linear-gradient(transparent 58%,#6B5A2A 58%)}}
+
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 14px 14px;margin-top:14px}
+.fig svg{display:block;width:100%;height:auto}
+.fig .cap{font-size:.8rem;color:var(--muted);margin:8px 4px 0}
+.big{font-family:var(--font-display);font-size:2.6rem;line-height:1;color:var(--accent-deep)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:14px}
+.facts p{margin:0;font-size:.92rem}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:.92rem;line-height:1.6;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);font-family:var(--font-display);font-weight:700;font-size:1.2rem;color:#3F3431}
+.steps b{font-family:var(--font-display)}
+.warn{display:flex;gap:10px;align-items:flex-start;background:var(--night-soft);border-radius:14px;padding:12px 14px;margin-top:14px;font-size:.88rem;line-height:1.7}
+.warn .lab{flex:0 0 auto;font-size:.72rem;font-weight:700;color:var(--night);border:1px solid var(--night);border-radius:999px;padding:1px 9px;margin-top:2px}
+.srcs{font-size:.78rem;color:var(--muted);margin:10px 2px 0}
+</style>
+
+<div class="wrap">
+
+<div class="who"><a href="./" style="text-decoration:none">あかり｜時間がない人の美容</a></div>
+<p class="prtop">【PR】このページには楽天アフィリエイトの広告（リンク）が含まれます</p>
+
+<div class="hero">
+  <h1>インスタで<br>紹介した家具</h1>
+  <p>Instagram「あかり｜整える暮らし」の投稿で紹介した家具です。サイズや付けられる壁は、買う前に商品ページで確かめてください。</p>
+</div>
+
+<h2>紹介した家具</h2>
+<div class="worry">
+  <div class="pick" style="border-top:0;margin-top:0;padding-top:0">
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/mujirushi-ryohin/cabinet/item17/4550344505083-6.jpg?_ex=300x300" alt="無印良品 壁に付けられる家具3連ハンガー">
+    <div><span class="badge">脱衣所・パジャマの置き場所</span>
+      <div class="brand">無印良品</div><div class="name">壁に付けられる家具 3連ハンガー（オーク材突板 44cm）</div>
+      <p class="why">「あと1回着るパジャマ」の回。フック1つに1人分。石膏ボードの壁に付けるタイプ（ショップ表記）</p>
+      <a class="go" href="#MUJI_LINK" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
+  </div>
+  <div class="pick" style="border-top:0;margin-top:0;padding-top:0">
+    <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/aandi/cabinet/jej0/dccevo/w4wl_main.jpg?_ex=300x300" alt="壁付デコニーシーヴォ ワイド4段">
+    <div><span class="badge">洗面所・タオルと着替え</span>
+      <div class="brand">デコニー</div><div class="name">壁付デコニーシーヴォ ワイド 4段</div>
+      <p class="why">「4段と5段どっち？」「洗面所がごちゃつく」の回。高さ約86.1cm（ショップ表記）</p>
+      <a class="go" href="#CHEST_LINK" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></div>
+  </div>
+</div>
+
+<div class="warn"><span class="lab">買う前に</span><span>置きたい所の幅・奥行き・高さと、引き出しを開けるスペースを測っておくと安心です。</span></div>
+
+<h2>置き場所の考え方</h2>
+<div class="doors">
+  <a class="door" href="okiba.html"><img src="it_shelf.png" alt=""><span>スキンケア、家のどこに置く？（間取りの図）</span></a>
+  <a class="door" href="ofuro.html"><img src="it_order.png" alt=""><span>お風呂上がり10分、親子2人ぶん（図）</span></a>
+  <a class="door" href="./"><img src="it_rinse.png" alt=""><span>トップ（悩みから選ぶ）</span></a>
+</div>
+
+<div class="note">
+  <p>※ このページには<b>楽天アフィリエイトのリンク</b>が含まれます。ここから購入されると、売上の一部が運営者に入ることがあります。</p>
+  <p>※ サイズなどはショップのページの表記です。値段や在庫はショップのページで見てください。</p>
+  <p>※ 商品の画像は楽天市場の物です。アイコンはAIで作った画像です。</p>
+</div>
+<footer>2026年12月 時点 ／ あかり（34歳・共働き・姉妹の母）</footer>
+
+</div>
